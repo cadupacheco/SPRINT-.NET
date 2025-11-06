@@ -1,0 +1,274 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>API_NET</name>
+    </assembly>
+    <members>
+        <member name="M:Sprint1.Controllers.HealthController.Get">
+            <summary>
+            Verifica se a API está funcionando
+            </summary>
+            <returns>Status da API</returns>
+            <response code="200">API está funcionando</response>
+        </member>
+        <member name="M:Sprint1.Controllers.HealthController.TestOracleConnection">
+            <summary>
+            Testa a conexão com o banco Oracle
+            </summary>
+            <returns>Status da conexão Oracle</returns>
+        </member>
+        <member name="M:Sprint1.Controllers.MlController.Predict(System.Single)">
+            <summary>
+            Retorna a previsão a partir de um valor numérico (exemplo ML.NET).
+            </summary>
+        </member>
+        <member name="M:Sprint1.Controllers.ModeloController.GetModelos(System.Int32,System.Int32)">
+            <summary>
+            Lista todos os modelos de motos com paginação
+            </summary>
+            <param name="pageNumber">Número da página (padrão: 1)</param>
+            <param name="pageSize">Itens por página (padrão: 10)</param>
+            <returns>Lista paginada de modelos</returns>
+            <response code="200">Lista de modelos retornada com sucesso</response>
+        </member>
+        <member name="M:Sprint1.Controllers.ModeloController.GetModeloById(System.Int32)">
+            <summary>
+            Busca um modelo específico por ID
+            </summary>
+            <param name="id">ID do modelo</param>
+            <returns>Dados do modelo solicitado</returns>
+            <response code="200">Modelo encontrado</response>
+            <response code="404">Modelo não encontrado</response>
+        </member>
+        <member name="M:Sprint1.Controllers.ModeloController.CreateModelo(Sprint1.Dtos.ModeloCreateDto)">
+            <summary>
+            Cria um novo modelo de moto
+            </summary>
+            <param name="createDto">Dados do modelo a ser criado</param>
+            <returns>Modelo criado com sucesso</returns>
+            <response code="201">Modelo criado com sucesso</response>
+            <response code="400">Dados inválidos</response>
+        </member>
+        <member name="M:Sprint1.Controllers.ModeloController.UpdateModelo(System.Int32,Sprint1.Dtos.ModeloCreateDto)">
+            <summary>
+            Atualiza um modelo existente
+            </summary>
+            <param name="id">ID do modelo a ser atualizado</param>
+            <param name="updateDto">Dados atualizados do modelo</param>
+            <returns>Confirmação da atualização</returns>
+            <response code="204">Modelo atualizado com sucesso</response>
+            <response code="400">Dados inválidos</response>
+            <response code="404">Modelo não encontrado</response>
+        </member>
+        <member name="M:Sprint1.Controllers.ModeloController.DeleteModelo(System.Int32)">
+            <summary>
+            Remove um modelo do sistema
+            </summary>
+            <param name="id">ID do modelo a ser removido</param>
+            <returns>Confirmação da exclusão</returns>
+            <response code="204">Modelo removido com sucesso</response>
+            <response code="404">Modelo não encontrado</response>
+        </member>
+        <member name="M:Sprint1.Controllers.MotoController.GetMotos(System.Int32,System.Int32)">
+            <summary>
+            Lista todas as motos com paginação
+            </summary>
+            <param name="pageNumber">Número da página (padrão: 1)</param>
+            <param name="pageSize">Itens por página (padrão: 10)</param>
+            <returns>Lista paginada de motos</returns>
+            <response code="200">Lista de motos retornada com sucesso</response>
+        </member>
+        <member name="M:Sprint1.Controllers.MotoController.GetMotoById(System.Int32)">
+            <summary>
+            Busca uma moto específica por ID
+            </summary>
+            <param name="id">ID da moto</param>
+            <returns>Dados da moto solicitada</returns>
+            <response code="200">Moto encontrada</response>
+            <response code="404">Moto não encontrada</response>
+        </member>
+        <member name="M:Sprint1.Controllers.MotoController.CreateMoto(Sprint1.Dtos.MotoCreateDto)">
+            <summary>
+            Cria uma nova moto
+            </summary>
+            <param name="createDto">Dados da moto a ser criada</param>
+            <returns>Moto criada com sucesso</returns>
+            <response code="201">Moto criada com sucesso</response>
+            <response code="400">Dados inválidos</response>
+        </member>
+        <member name="M:Sprint1.Controllers.MotoController.UpdateMoto(System.Int32,Sprint1.Dtos.MotoCreateDto)">
+            <summary>
+            Atualiza uma moto existente
+            </summary>
+            <param name="id">ID da moto a ser atualizada</param>
+            <param name="updateDto">Dados atualizados da moto</param>
+            <returns>Confirmação da atualização</returns>
+            <response code="204">Moto atualizada com sucesso</response>
+            <response code="400">Dados inválidos</response>
+            <response code="404">Moto não encontrada</response>
+        </member>
+        <member name="M:Sprint1.Controllers.MotoController.DeleteMoto(System.Int32)">
+            <summary>
+            Remove uma moto do sistema
+            </summary>
+            <param name="id">ID da moto a ser removida</param>
+            <returns>Confirmação da exclusão</returns>
+            <response code="204">Moto removida com sucesso</response>
+            <response code="404">Moto não encontrada</response>
+        </member>
+        <member name="M:Sprint1.Controllers.PatioController.GetPatios(System.Int32,System.Int32)">
+            <summary>
+            Lista todos os pátios com paginação
+            </summary>
+            <param name="pageNumber">Número da página (padrão: 1)</param>
+            <param name="pageSize">Itens por página (padrão: 10)</param>
+            <returns>Lista paginada de pátios</returns>
+            <response code="200">Lista de pátios retornada com sucesso</response>
+        </member>
+        <member name="M:Sprint1.Controllers.PatioController.GetPatioById(System.Int32)">
+            <summary>
+            Busca um pátio específico por ID
+            </summary>
+            <param name="id">ID do pátio</param>
+            <returns>Dados do pátio solicitado</returns>
+            <response code="200">Pátio encontrado</response>
+            <response code="404">Pátio não encontrado</response>
+        </member>
+        <member name="M:Sprint1.Controllers.PatioController.CreatePatio(Sprint1.Dtos.PatioCreateDto)">
+            <summary>
+            Cria um novo pátio
+            </summary>
+            <param name="createDto">Dados do pátio a ser criado</param>
+            <returns>Pátio criado com sucesso</returns>
+            <response code="201">Pátio criado com sucesso</response>
+            <response code="400">Dados inválidos</response>
+        </member>
+        <member name="M:Sprint1.Controllers.PatioController.UpdatePatio(System.Int32,Sprint1.Dtos.PatioCreateDto)">
+            <summary>
+            Atualiza um pátio existente
+            </summary>
+            <param name="id">ID do pátio a ser atualizado</param>
+            <param name="updateDto">Dados atualizados do pátio</param>
+            <returns>Confirmação da atualização</returns>
+            <response code="204">Pátio atualizado com sucesso</response>
+            <response code="400">Dados inválidos</response>
+            <response code="404">Pátio não encontrado</response>
+        </member>
+        <member name="M:Sprint1.Controllers.PatioController.DeletePatio(System.Int32)">
+            <summary>
+            Remove um pátio do sistema
+            </summary>
+            <param name="id">ID do pátio a ser removido</param>
+            <returns>Confirmação da exclusão</returns>
+            <response code="204">Pátio removido com sucesso</response>
+            <response code="404">Pátio não encontrado</response>
+        </member>
+        <member name="T:Sprint1.Dtos.MotoCreateDto">
+            <summary>
+            Dados necessários para criar uma nova moto
+            </summary>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.Placa">
+            <summary>
+            Placa da moto (formato ABC-1234)
+            </summary>
+            <example>ABC-1234</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.Cor">
+            <summary>
+            Cor da moto
+            </summary>
+            <example>Vermelha</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.Status">
+            <summary>
+            Status da moto (available, maintenance, rented, out_of_service)
+            </summary>
+            <example>available</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.LocationX">
+            <summary>
+            Coordenada X (latitude) da localização da moto
+            </summary>
+            <example>-23.5505</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.LocationY">
+            <summary>
+            Coordenada Y (longitude) da localização da moto
+            </summary>
+            <example>-46.6333</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.BatteryLevel">
+            <summary>
+            Nível da bateria (0-100)
+            </summary>
+            <example>85</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.FuelLevel">
+            <summary>
+            Nível de combustível (0-100)
+            </summary>
+            <example>75</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.Mileage">
+            <summary>
+            Quilometragem da moto
+            </summary>
+            <example>15000</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.NextMaintenanceDate">
+            <summary>
+            Data da próxima manutenção (ISO 8601)
+            </summary>
+            <example>2025-02-15T10:00:00Z</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.AssignedBranch">
+            <summary>
+            Filial responsável pela moto
+            </summary>
+            <example>São Paulo Centro</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.TechnicalInfo">
+            <summary>
+            Informações técnicas adicionais da moto
+            </summary>
+            <example>Bateria: 85%, Última manutenção: 15/01/2025</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.ModeloId">
+            <summary>
+            ID do modelo da moto
+            </summary>
+            <example>1</example>
+        </member>
+        <member name="P:Sprint1.Dtos.MotoCreateDto.PatioId">
+            <summary>
+            ID do pátio onde a moto ficará
+            </summary>
+            <example>1</example>
+        </member>
+        <member name="T:API_NET.Migrations.AddMobileCompatibilityFields">
+            <inheritdoc />
+        </member>
+        <member name="M:API_NET.Migrations.AddMobileCompatibilityFields.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:API_NET.Migrations.AddMobileCompatibilityFields.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:API_NET.Migrations.AddMobileCompatibilityFields.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:API_NET.Migrations.InitialOracleSetup">
+            <inheritdoc />
+        </member>
+        <member name="M:API_NET.Migrations.InitialOracleSetup.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:API_NET.Migrations.InitialOracleSetup.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:API_NET.Migrations.InitialOracleSetup.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

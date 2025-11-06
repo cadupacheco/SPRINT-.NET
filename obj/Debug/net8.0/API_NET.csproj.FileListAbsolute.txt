@@ -1,0 +1,490 @@
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\appsettings.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\API_NET.staticwebassets.endpoints.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\API_NET.exe
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\API_NET.deps.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\API_NET.runtimeconfig.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\API_NET.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\API_NET.pdb
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\API_NET.xml
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Humanizer.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Scrutor.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.csproj.AssemblyReference.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.AssemblyInfoInputs.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.AssemblyInfo.cs
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.csproj.CoreCompileInputs.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.sourcelink.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\scopedcss\bundle\API_NET.styles.css
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.csproj.Up2Date
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\refint\API_NET.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.xml
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.pdb
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\API_NET.genruntimeconfig.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET\obj\Debug\net8.0\ref\API_NET.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\appsettings.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\API_NET.staticwebassets.endpoints.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\API_NET.exe
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\API_NET.deps.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\API_NET.runtimeconfig.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\API_NET.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\API_NET.pdb
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\API_NET.xml
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Humanizer.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Scrutor.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.csproj.AssemblyReference.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.AssemblyInfoInputs.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.AssemblyInfo.cs
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.csproj.CoreCompileInputs.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.sourcelink.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\scopedcss\bundle\API_NET.styles.css
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.csproj.Up2Date
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\refint\API_NET.dll
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.xml
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.pdb
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\API_NET.genruntimeconfig.cache
+C:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint3\Development with .NET (F)\obj\Debug\net8.0\ref\API_NET.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.csproj.AssemblyReference.cache
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.AssemblyInfoInputs.cache
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.AssemblyInfo.cs
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.csproj.CoreCompileInputs.cache
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.MvcApplicationPartsAssemblyInfo.cs
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.MvcApplicationPartsAssemblyInfo.cache
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.sourcelink.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\refint\API_NET.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.xml
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.pdb
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\appsettings.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\obj\project.assets.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\obj\Tests.csproj.nuget.dgspec.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\API_NET.staticwebassets.endpoints.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\API_NET.exe
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\API_NET.deps.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\API_NET.runtimeconfig.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\API_NET.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\API_NET.pdb
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\API_NET.xml
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Humanizer.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Versioning.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.Data.Sqlite.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.ML.Core.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.ML.Data.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.ML.KMeansClustering.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.ML.PCA.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.ML.StandardTrainers.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.ML.Transforms.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.ML.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.ML.CpuMath.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.ML.DataView.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Microsoft.OpenApi.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Mono.TextTemplating.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Newtonsoft.Json.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Scrutor.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\SQLitePCLRaw.batteries_v2.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\SQLitePCLRaw.core.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\SQLitePCLRaw.provider.e_sqlite3.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.Filters.Abstractions.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.CodeDom.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Composition.Convention.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Composition.Hosting.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Composition.Runtime.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Composition.TypedParts.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Numerics.Tensors.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-arm\native\libLdaNative.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-arm64\native\libLdaNative.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-x64\native\libLdaNative.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\osx-arm64\native\libLdaNative.dylib
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\osx-x64\native\libLdaNative.dylib
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win-arm64\native\LdaNative.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win-x64\native\LdaNative.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win-x86\native\LdaNative.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-arm\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-arm64\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-armel\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-mips64\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-s390x\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-x64\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux-x86\native\libe_sqlite3.so
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win-arm\native\e_sqlite3.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win-arm64\native\e_sqlite3.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win-x64\native\e_sqlite3.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win-x86\native\e_sqlite3.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\scopedcss\bundle\API_NET.styles.css
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\staticwebassets.build.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\staticwebassets.build.json.cache
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\staticwebassets.development.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.csproj.Up2Date
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\API_NET.genruntimeconfig.cache
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\obj\Debug\net8.0\ref\API_NET.dll
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\obj\Debug\net8.0\MvcTestingAppManifest.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\obj\Debug\net8.0\Tests.sourcelink.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\API_NET.deps.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\API_NET.runtimeconfig.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\API_NET.staticwebassets.endpoints.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\appsettings.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\MvcTestingAppManifest.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests.deps.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests.runtimeconfig.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\obj\Debug\net8.0\MvcTestingAppManifest.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\obj\Debug\net8.0\Tests.sourcelink.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\obj\project.assets.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\obj\Tests.csproj.nuget.dgspec.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\API_NET.deps.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\API_NET.runtimeconfig.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\API_NET.staticwebassets.endpoints.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\appsettings.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\MvcTestingAppManifest.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests.deps.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests.runtimeconfig.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\obj\Debug\net8.0\MvcTestingAppManifest.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\obj\Debug\net8.0\Tests.sourcelink.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\obj\project.assets.json
+c:\Users\cadup\Documents\Aulas fiap\Fiap 2025\Sprint4\Development with .NET\Sprint-.NET\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\bin\Debug\net8.0\Tests\obj\Tests.csproj.nuget.dgspec.json
